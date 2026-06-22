@@ -1,0 +1,6 @@
+{
+  "name": "IdeaBox",
+  "description": "A warm and optimism-filled creativity platform to dump, refine, and plan your next big initiatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

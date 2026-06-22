@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #FF7043;
+  --color-brand-hover: #E64A19;
+  --color-app-dark: #2D241E;
+  --color-app-muted: #8C7D70;
+  --color-app-bg: #FCF9F4;
+  --color-app-border: #F0E5D8;
+  --color-app-tag: #F5F1EB;
+}
+
+/* Custom warm, creative elements and scrollbar styling matching Vibrant Palette */
+body {
+  background-color: #FCF9F4; /* Warm cream background */
+  color: #2D241E; /* Deep charcoal warm dark text */
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Beautiful organic custom animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FCF9F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #F0E5D8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8C7D70;
+}
+
+/* Glowing text highlight */
+.title-glow {
+  text-shadow: 0 0 40px rgba(255, 112, 67, 0.15);
+}
